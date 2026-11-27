@@ -1,0 +1,24 @@
+{
+  "name": "dsh-checkpoint",
+  "version": "0.1.0",
+  "description": "给 agent 的每一步操作自动打快照，后悔随时回滚",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "dsh-checkpoint": "./cli.js"
+  },
+  "engines": {
+    "dsh": "0.2.3-alpha.2",
+    "node": ">=24.22.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "git",
+    "checkpoint"
+  ]
+}
